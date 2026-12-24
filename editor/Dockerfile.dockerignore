@@ -1,0 +1,23 @@
+# Mirror of root .dockerignore MINUS the `editor` line. BuildKit REPLACES (does
+# not merge) the root file for builds using editor/Dockerfile, so keep in sync.
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.env
+.env.*
+*.log
+coverage
+docs
+.cursor
+.pnpm-store
+**/.pnpm-store
+clients
+tools
+
+# Editor-specific noise (explicit; largely covered by globs above)
+editor/node_modules
+editor/dist
+editor/coverage
+editor/tsconfig.tsbuildinfo

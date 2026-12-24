@@ -1,0 +1,9 @@
+node_modules
+.pnpm-store
+dist
+coverage
+*.log
+.env
+.env.*
+.git
+vendor

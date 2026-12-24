@@ -1,0 +1,8 @@
+# Image-only stack: no host bind-mounts for editor/api sources.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up --build
+services:
+  editor:
+    volumes: !reset []
+
+  api:
+    volumes: !reset []

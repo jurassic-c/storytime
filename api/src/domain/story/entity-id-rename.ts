@@ -1,0 +1,1 @@
+export { renameEntityId, type EntityIdRenameKind } from "@storytime/schema";

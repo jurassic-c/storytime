@@ -1,0 +1,16 @@
+# editor/Dockerfile.dockerignore mirrors this file minus `editor`; update both.
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.env
+.env.*
+*.log
+coverage
+docs
+.cursor
+.pnpm-store
+**/.pnpm-store
+clients
+tools

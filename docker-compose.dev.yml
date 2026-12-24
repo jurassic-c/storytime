@@ -1,0 +1,4 @@
+# Compatibility stub — hot-reload bind mounts and `pnpm dev` live in docker-compose.yml.
+# Plain `docker compose up` is the default dev stack; you do not need this file.
+# Keep passing `-f docker-compose.dev.yml` only if an older script still references it.
+services: {}

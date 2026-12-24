@@ -1,0 +1,33 @@
+{
+  "name": "@storytime/api",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "test": "AUTH_STORE=memory vitest run",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate && tsx src/scripts/migrate-data.ts",
+    "convert:live-set-apply": "tsx src/scripts/convert-live-set-apply.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.4",
+    "@storytime/schema": "file:./vendor/schema",
+    "bcrypt": "^6.0.0",
+    "drizzle-orm": "^0.44.2",
+    "hono": "^4.8.3",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^22.15.30",
+    "@types/pg": "^8.15.4",
+    "drizzle-kit": "^0.31.1",
+    "tsx": "^4.19.4",
+    "typescript": "~5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
